@@ -1,0 +1,13 @@
+{
+    "compilerOptions": {
+        "strict": true,
+        "target": "ESNext",
+        "module": "NodeNext",
+        "moduleResolution": "NodeNext",
+        "rootDir": ".",
+        "outDir": "../../dist-electron",
+        "skipLibCheck": true
+    },
+    "include": ["**/*.ts"],
+    "exclude": ["../../dist-electron"]
+}
